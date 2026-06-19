@@ -1,0 +1,41 @@
+Act as a Senior Frontend Security Engineer. Build a sleek, modern, single-page developer portfolio for an Application Security Engineer using React, Tailwind CSS, Framer Motion (for transitions), and Recharts (for data visualization). 
+
+Design System & Vibe:
+- Theme: "Enterprise Private." Strict dark mode (slate-950 background). Highly formal, muted, and professional. Use subtle emerald green and cyan purely for data highlights.
+- Typography: Monospace for technical data/headers, clean sans-serif for reading text.
+- Privacy & Security Focus: Do not include any third-party tracking scripts or Google Analytics. Include strict Content Security Policy (CSP) meta tags in the document head to prevent XSS. 
+
+Animations (Framer Motion):
+- Implement smooth, formal page transitions. Sections should fade in and slide up slightly (duration: 0.6s, ease-in-out) as they scroll into view. No bouncy or playful animations. Keep it highly corporate and smooth.
+
+Core Components:
+1. Hero Section: 
+   - Title: "Navaneeth Sajan | Security & Infrastructure Engineering"
+   - Subtitle: "B.Tech CSE (Cybersecurity & Digital Forensics) - 2027"
+   - Buttons: "Deploy Resume" and "View GitHub Repository".
+
+2. The Telemetry Dashboard (Data Visualization):
+   - Use 'Recharts' to render a formal Bar Chart (Histogram) titled "Vulnerability Triage Frequency & Resolution Pipeline". 
+   - X-Axis labels: "Auth Bypass", "SQLi", "XSS", "Command Injection", "IDOR".
+   - Y-Axis: "Threats Mitigated".
+   - Make the bars a clean, glowing emerald color. This proves I can build the exact security dashboards Rubrik is asking for.
+
+3. Skills Terminal: 
+   - A UI component styled like a macOS/Linux terminal.
+   - Code snippet typing effect (using Framer Motion) that renders:
+     const engineer = {
+       languages: ["JavaScript/TypeScript", "Python", "Bash", "C/C++"],
+       infrastructure: ["Docker", "AWS", "CI/CD", "Microservices"],
+       security: ["SSDLC", "SIEM", "Burp Suite", "OWASP Top 10"]
+     };
+
+4. Enterprise Projects Grid:
+   - Card 1: "Aegis | AppSec SIEM Dashboard" (React, Node.js, Express, MongoDB)
+   - Card 2: "HyperLink Sentinel | Phishing Defense" (Electron.js, React)
+   - Hover effect: Cards elevate smoothly and borders illuminate subtly.
+
+5. Secure Footer:
+   - Minimalist. "Connection Secure. End-to-End Encrypted."
+   - GitHub and Email links.
+
+Build the entire single-page application, ensuring it is fully responsive for mobile devices and prioritizes fast, secure rendering.
